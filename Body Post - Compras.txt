@@ -1,0 +1,63 @@
+{
+  "PurchaseOrderType": "NB",
+  "CompanyCode": "P001",
+  "PurchasingOrganization": "AR01",
+  "PurchasingGroup": "004",
+  "Supplier": "1002792",
+  "SupplyingSupplier": "1002792",
+  "InvoicingParty": "1002792",
+  "PaymentTerms": "DI10",
+  "DocumentCurrency": "BRL",
+  "Language": "PT",
+  "_PurchaseOrderItem": [
+    {
+      "PurchaseOrderItem": "10",
+      "PurchaseOrderCategory": "F",
+      "CompanyCode": "P001",
+      "Plant": "P001",
+      "Material": "PJADM-SN-MEI",
+      "MaterialGroup": "SER0001",
+      "PurchaseOrderItemText": "PJ ADM - SN MEI",
+      "AccountAssignmentCategory": "K",
+      "ConsumptionPosting": "V",
+      "OrderQuantity": 1,
+      "PurchaseOrderQuantityUnit": "PC",
+      "NetPriceAmount": 100,
+      "DocumentCurrency": "BRL",
+      "NetPriceQuantity": 1,
+      "OrderPriceUnit": "PC",
+      "PurgDocPriceDate": "2026-03-03",
+
+      "_PurOrdAccountAssignment": [
+        {
+          "AccountAssignmentNumber": "1",
+          "CostCenter": "CCP0010017",
+          "GLAccount": "5103010109",
+          "ProfitCenter": "CLP0010002",
+          "Quantity": 1,
+          "OrderQuantityUnit": "PC",
+          "DocumentCurrency": "BRL"
+        }
+      ],
+
+      "_PurOrdPricingElement": [
+        {
+          "ConditionType": "PMP0",
+          "ConditionRateAmount": 100,
+          "ConditionCurrency": "BRL",
+          "ConditionQuantity": 1,
+          "ConditionQuantityUnit": "PC"
+        }
+      ],
+
+      "_PurchaseOrderScheduleLineTP": [
+        {
+          "ScheduleLine": "1",
+          "ScheduleLineDeliveryDate": "2026-04-03",
+          "ScheduleLineOrderQuantity": 1,
+          "PurchaseOrderQuantityUnit": "PC"
+        }
+      ]
+    }
+  ]
+}
